@@ -4,9 +4,9 @@
 
 ## 下载
 
-请在本页面的文件列表中下载：
+点击这里下载最新版：
 
-**大宝桌面宠物-通用兼容版.zip**
+**[下载大宝桌面宠物 v1.0（macOS）](https://github.com/mamamaannie/dabao-desktop-pet/releases/download/v1.0.0/DabaoDesktopPet-macOS-v1.0.zip)**
 
 解压后，按照压缩包内的《使用说明》安装。
 
